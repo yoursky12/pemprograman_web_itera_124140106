@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Frontend / Node
+node_modules/
+
+# IDE
+.vscode/
+.idea/
